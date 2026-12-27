@@ -1,6 +1,6 @@
 # Hi There! 👋 I'm **Muhammad Mousa Naeem**  
 
-![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=muhammad-mousa&theme=minimal&hide_border=true&area=true)  
+[![muhammad-mousa's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=muhammad-mousa&theme=green&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 ---
 ## 🚀 About Me  
