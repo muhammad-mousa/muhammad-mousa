@@ -61,7 +61,7 @@ If your team has a manual task or a slow report in an existing application, [tel
 
 | GitHub Stats                                                                 |
 |------------------------------------------------------------------------------|
-| [![Mousa's GitHub Stats](https://github-readme-stats.vercel.app/api?username=muhammad-mousa&show_icons=true&theme=solarized-light&cache_seconds=40)](https://linkedin.com/in/muhammad-mousa-naeem)
+[![muhammad-mousa's GitHub Stats](https://www.githubstats.tech/api/card?username=muhammad-mousa&theme=everforest-dark&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=1&show_issues=1&show_contributed=1&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)(https://linkedin.com/in/muhammad-mousa-naeem)
 
 ---
 
