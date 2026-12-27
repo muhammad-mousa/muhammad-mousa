@@ -5,9 +5,12 @@
 ---
 ## 🚀 About Me  
 
-I'm a **Software Engineer** with a strong focus on **Microsoft .NET** and **Angular**, backed by **2 years of professional experience**.  
-I am currently diving deeper into **Microsoft Azure DevOps** and exploring the cutting-edge world of **AI technologies**.  
-My passion lies in crafting **scalable, efficient, and robust solutions** while staying at the forefront of evolving technologies.  
+I'm a **full-stack .NET and Angular developer** with three years of professional experience improving existing web applications. I build features from the **C# and ASP.NET Web API** backend through to the **Angular** screens people use every day.
+
+- **Workflow automation.** I built a feature that lets front-desk staff generate, edit, and submit letters for approval inside their existing application. It saves preparation time and helps staff avoid typing errors.
+- **SQL Server reporting.** I build filtered reports that help staff find relevant cases. When I tuned a slow report, I compared load times using the same filters and data to check the improvement.
+
+If your team has a manual task or a slow report in an existing application, [tell me what you'd like to improve](mailto:mousa.naeem.01@outlook.com).
 
 ---
 
