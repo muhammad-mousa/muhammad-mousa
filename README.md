@@ -62,7 +62,7 @@ If your team has a manual task or a slow report in an existing application, [tel
 
 ## 📈 GitHub Stats
 
-[![GitHub stats for muhammad-mousa](https://github-stats-extended.vercel.app/api?username=muhammad-mousa&show_icons=true&theme=github_dark&hide_border=true)](https://github.com/muhammad-mousa)
+[![GitHub stats for muhammad-mousa](https://github-stats-extended.vercel.app/api?username=muhammad-mousa&show_icons=true&theme=github_light&hide_border=true)](https://github.com/muhammad-mousa)
 
 
 ---
