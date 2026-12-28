@@ -62,6 +62,8 @@ If your team has a manual task or a slow report in an existing application, [tel
 
 ## 📈 GitHub Stats
 
+![GitHub streak and total contributions](https://streak-stats.demolab.com/?user=muhammad-mousa&theme=github-light&hide_border=true)
+
 [![GitHub stats for muhammad-mousa](https://github-stats-extended.vercel.app/api?username=muhammad-mousa&show_icons=true&theme=github_light&hide_border=true)](https://github.com/muhammad-mousa)
 
 
